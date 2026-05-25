@@ -17,8 +17,8 @@ export default function Footer() {
         </div>
         <div>
           <h4 className="text-white font-semibold mb-4">Contato</h4>
-          <p className="text-sm">📞 (32) 98496-8167</p>
-          <p className="text-sm">✉️ contato@luminajoias.com</p>
+          <p className="text-sm">📞 (32) 98494-0952</p>
+          <p className="text-sm">✉️ luminajoias@gmail.com</p>
           <p className="text-sm">📍 Muriaé - MG</p>
         </div>
         <div>
