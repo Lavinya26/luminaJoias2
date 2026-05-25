@@ -48,7 +48,7 @@ export default function Footer() {
         <p className="text-center text-xs text-zinc-500 mt-4">Até 12x sem juros no cartão | Pix com 10% de desconto</p>
       </div>
       <div className="text-center text-xs border-t border-zinc-800 pt-6 mt-6">
-        &copy; 2025 Lumina Joias - Todos os direitos reservados.
+        &copy; 2026 Lumina Joias - Projeto desenvolvido para fins educacionais. Imagens utilizadas apenas para estudo.
       </div>
     </footer>
   );
