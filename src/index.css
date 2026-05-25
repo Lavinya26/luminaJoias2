@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  /* Adicionando as cores sofisticadas para as joias */
+  --color-gold: #D4AF37;
+  --color-silver: #C0C0C0;
+}
